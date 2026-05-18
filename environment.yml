@@ -1,0 +1,40 @@
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python==3.11
+  - pip==24.2
+  - openmpi
+  - mpi4py
+  - cuda-toolkit=12.1
+  - libstdcxx-ng>=12
+  - pip:
+    - openai==1.51.2
+    # TODO: problems with vllm/minicheck on mac
+    - numpy==1.26.4
+    - minicheck[llm] @ git+https://github.com/Liyan06/MiniCheck.git@main
+    - torch==2.4.0 --index-url https://download.pytorch.org/whl/cu12
+    - vllm==0.6.3.post1
+    - transformers==4.46.0
+    - accelerate==1.4.0
+    - fastapi==0.115.3
+    - starlette==0.41.0
+    - uvicorn==0.32.0
+    - requests==2.32.3
+    - langchain-text-splitters
+    - pre-commit==4.0.1
+    - pylint==3.3.1
+    - mypy==1.12.0
+    - nltk==3.9.1
+    - tabulate
+    - scikit-learn
+    - groq
+    # - gensim
+    - k_means_constrained
+    - matplotlib
+    - kagglehub
+    - deepspeed==0.14.0
+    - bitsandbytes==0.42.0
+    - tqdm==4.66.2

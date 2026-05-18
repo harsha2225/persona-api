@@ -1,0 +1,54 @@
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+temp/
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Build output directories
+dist/
+build/
+target/
+data/
+features/
+logs/
+results/
+style_results/
+utils/__pycache__
+ckpt/
+claude_changes/
+*.npy
+
+# Environment variables
+.env
+.flaskenv
+.env.local
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.bak
+*.pyc
+
+# Operating System generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Specific file types
+*.zip
+*.tar.gz
+*.rar
+
+# Example of negating a pattern:
+# Ignore all .txt files, but not important.txt
+*.txt
+*.jsonl
+# !important.txt
+
+# Example of ignoring files at any depth
+**/cache/
